@@ -1,5 +1,5 @@
 context:
-  version: "14.5.0"
+  version: "14.6.0"
 
 package:
   name: checkstyle
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/checkstyle/checkstyle/archive/checkstyle-${{ version }}.tar.gz
-  sha256: e05c2f9c94bab51e30a2c203b8f12f545d7110bf2b5219de8ee65c96077fa106
+  sha256: c8ed049ab771bac0d2c14657cc25c1422c3ab754f1da681e3a010efd113a5e64
   target_directory: checkstyle
 
 build:
